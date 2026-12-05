@@ -1,8 +1,8 @@
-# RoboRigo Hardware（硬件仓库）
+# Roborigo Hardware（硬件仓库）
 
 [**English**](README.md) | [Chinese](README.zh-CN.md)
 
-**RoboRigo 的机械设计源文件 —— 全开源、可 3D 打印的人形机器人。**
+**Roborigo 的机械设计源文件 —— 全开源、可 3D 打印的人形机器人。**
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Hardware](https://img.shields.io/badge/hardware-3D%20printable-blueviolet.svg)](https://github.com/ZerothRobot/roborigo-hardware)
@@ -11,9 +11,9 @@
 
 ## 简介
 
-本仓库是 **[RoboRigo](https://github.com/ZerothRobot/roborigo)** 的硬件子仓库，包含机器人本体的机械设计源文件（SolidWorks 零件与装配体）。
+本仓库是 **[Roborigo](https://github.com/ZerothRobot/roborigo)** 的硬件子仓库，包含机器人本体的机械设计源文件（SolidWorks 零件与装配体）。
 
-RoboRigo 是一台全开源、可 3D 打印的人形机器人，拥有 **21 个自由度**与模块化关节模组：
+Roborigo 是一台全开源、可 3D 打印的人形机器人，拥有 **21 个自由度**与模块化关节模组：
 
 - **21 自由度** —— 双腿 12、躯干 1、双臂 8。
 - **模块化关节模组** —— 6 个 25 N·m 与 15 个 10 N·m 峰值扭矩模组。
@@ -42,7 +42,7 @@ roborigo-hardware/
 
 ## 使用说明
 
-1. 将本仓库与其他 RoboRigo 组件仓库克隆为同级目录（参见主仓库的[目录结构说明](https://github.com/ZerothRobot/roborigo#quick-start)）。
+1. 将本仓库与其他 Roborigo 组件仓库克隆为同级目录（参见主仓库的[目录结构说明](https://github.com/ZerothRobot/roborigo#quick-start)）。
 2. 使用较新版本的 **SolidWorks** 打开 `Roborigo_V0.2/Roborigo.SLDASM`，即可查看整机装配体。
 3. 结构件可导出 STL 用于 FDM 3D 打印；打印参数与材料建议将随装配指南一并提供。
 
@@ -64,4 +64,4 @@ roborigo-hardware/
 
 ## 许可证
 
-本仓库采用 [Apache License 2.0](LICENSE)，与 RoboRigo 主仓库保持一致。
+本仓库采用 [Apache License 2.0](LICENSE)，与 Roborigo 主仓库保持一致。

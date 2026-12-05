@@ -1,8 +1,8 @@
-# RoboRigo Hardware
+# Roborigo Hardware
 
 [**English**](README.md) | [Chinese](README.zh-CN.md)
 
-**Mechanical design source files for RoboRigo — a fully open-source, 3D-printed humanoid robot.**
+**Mechanical design source files for Roborigo — a fully open-source, 3D-printed humanoid robot.**
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Hardware](https://img.shields.io/badge/hardware-3D%20printable-blueviolet.svg)](https://github.com/ZerothRobot/roborigo-hardware)
@@ -11,9 +11,9 @@
 
 ## About
 
-This repository is the hardware component of **[RoboRigo](https://github.com/ZerothRobot/roborigo)**, containing the mechanical design source files (SolidWorks parts and assemblies) for the robot body.
+This repository is the hardware component of **[Roborigo](https://github.com/ZerothRobot/roborigo)**, containing the mechanical design source files (SolidWorks parts and assemblies) for the robot body.
 
-RoboRigo is a fully open-source, 3D-printed humanoid robot with **21 degrees of freedom** and modular actuators:
+Roborigo is a fully open-source, 3D-printed humanoid robot with **21 degrees of freedom** and modular actuators:
 
 - **21 DOF** — 12 in the legs, 1 in the torso, 8 in the arms.
 - **Modular joint modules** — 6 × 25 N·m and 15 × 10 N·m peak torque.
@@ -44,7 +44,7 @@ The part files include:
 
 ## Getting Started
 
-1. Clone this repository as a sibling directory of the other RoboRigo component repositories (see the [workspace layout](https://github.com/ZerothRobot/roborigo#quick-start)).
+1. Clone this repository as a sibling directory of the other Roborigo component repositories (see the [workspace layout](https://github.com/ZerothRobot/roborigo#quick-start)).
 2. Open `Roborigo_V0.2/Roborigo.SLDASM` with a recent version of **SolidWorks** to inspect the full assembly.
 3. Structural parts can be exported to STL for FDM 3D printing. Print settings and per-part material recommendations will be provided with the assembly guide.
 
@@ -66,4 +66,4 @@ The authoritative robot description (URDF / MJCF / meshes / joint definitions / 
 
 ## License
 
-This project is licensed under the [Apache License 2.0](LICENSE), consistent with the main RoboRigo repository.
+This project is licensed under the [Apache License 2.0](LICENSE), consistent with the main Roborigo repository.
