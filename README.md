@@ -2,7 +2,7 @@
 
 [**English**](README.md) | [Chinese](README.zh-CN.md)
 
-**Mechanical design source files for Roborigo — a fully open-source, 3D-printed humanoid robot.**
+**Mechanical design source files for Roborigo — a 3D-printable, open-source humanoid robot.**
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Hardware](https://img.shields.io/badge/hardware-3D%20printable-blueviolet.svg)](https://github.com/ZerothRobot/roborigo-hardware)
@@ -13,18 +13,19 @@
 
 This repository is the hardware component of **[Roborigo](https://github.com/ZerothRobot/roborigo)**, containing the mechanical design source files (SolidWorks parts and assemblies) for the robot body.
 
-Roborigo is a fully open-source, 3D-printed humanoid robot with **21 degrees of freedom** and modular actuators:
+Roborigo is a 3D-printable, open-source humanoid robot with **21 degrees of freedom** and modular actuators:
 
 - **21 DOF** — 12 in the legs, 1 in the torso, 8 in the arms.
-- **Modular joint modules** — 6 × 25 N·m and 15 × 10 N·m peak torque.
+- **Modular joint modules** — 25 N·m × 6 (legs) + 10 N·m × 15 (arms, waist, ankles) peak torque.
 - **3D printable** — Structural components can be made with a standard FDM 3D printer.
 - **Power** — 48 V / 5 Ah battery.
-- **Weight** — About 9.5 kg assembled.
+- **Weight** — **Under 10 kg, about 9.89 kg measured, light enough to carry with one hand**; the URDF model sums to about 9.55 kg (excluding wiring, fasteners and other physical differences).
 
 ## Repository Contents
 
 ```
 roborigo-hardware/
+├── BOM.xlsx                 # Reference bill of materials (with prices)
 └── Roborigo_V0.2/           # V0.2 mechanical design (SolidWorks)
     ├── Roborigo.SLDASM      # Full robot assembly
     ├── edu6.SLDASM          # EDU variant assembly
@@ -42,6 +43,19 @@ The part files include:
 
 > Note: Part files currently use Chinese file names. `镜向` means "mirrored", and `零位校准件` means "zero-position calibration fixture".
 
+## Bill of Materials
+
+`BOM.xlsx` is the reference build list for one complete robot:
+
+- **Compute and sensing** — RDK X5 (8 GB recommended), 64 GB microSD card, BMI088 IMU.
+- **Motion** — 15 × 10 N·m + 6 × 25 N·m joint modules, plus a USB-to-CAN adapter board.
+- **Power and safety** — 48 V / 5 Ah detachable battery, 48 V 2.5 A charger, DC breaker, 25–30 A emergency stop.
+- **Small parts** — XT30(2+2) harness, M2.5/M3 screws, pins, thrust bearings, rod-end bearings, universal joints, printed filament.
+
+The workbook also carries two wiring sheets: a purchase summary (21 × XT30(2+2) harnesses + 1 × XT60, 351 cm total) and a per-cable detail table with routing, length and solder direction.
+
+> Prices and marketplace links are a snapshot taken when the list was ordered. They are for budgeting and part selection only — actual prices move, and the links are not a supply commitment.
+
 ## Getting Started
 
 1. Clone this repository as a sibling directory of the other Roborigo component repositories (see the [workspace layout](https://github.com/ZerothRobot/roborigo#quick-start)).
@@ -52,8 +66,12 @@ The authoritative robot description (URDF / MJCF / meshes / joint definitions / 
 
 ## Roadmap
 
-- Bill of materials (BOM)
+The following materials are not public yet and will be released **during 2026** as the full
+development chain opens. Until then, "clone this repository and replicate the whole robot
+without ambiguity" must not be treated as an existing capability:
+
 - Assembly guide and calibration procedure
+- Print settings and material recommendations
 - Electronics and PCB design files
 
 ## Related Repositories
@@ -62,7 +80,7 @@ The authoritative robot description (URDF / MJCF / meshes / joint definitions / 
 |---|---|
 | **[roborigo](https://github.com/ZerothRobot/roborigo)** | Documentation and repository index |
 | **[roborigo-description](https://github.com/ZerothRobot/roborigo-description)** | Authoritative robot description (URDF / MJCF / meshes) |
-| **[roborigo-appearance](https://github.com/ZerothRobot/roborigo-appearance)** | Enclosures and DIY tools (depends on this repository) |
+| **[roborigo-appearance](https://github.com/ZerothRobot/roborigo-appearance)** | Enclosures and DIY tools (depends on this repository; opens in 2026) |
 
 ## License
 
